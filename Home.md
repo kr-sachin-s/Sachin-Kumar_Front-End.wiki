@@ -14,6 +14,7 @@ Ans.<ol><li>Moved the definition of the SingleListItem component inside the List
 <li>Updated the propTypes definition of the List component to correctly use the arrayOf propType and make the items prop required.</li>
 <li>Changed the defaultProps definition of the List component to use an empty array instead of null.</li></ol>
 
+App.Js Code:
 ```
 import React from 'react';
 import List from './component/List';
@@ -38,8 +39,6 @@ const App = () => {
 
 
 // Single List Item
-
-
 
 
 export default App;
