@@ -15,7 +15,7 @@ Ans.<ol><li>Moved the definition of the SingleListItem component inside the List
 <li>Changed the defaultProps definition of the List component to use an empty array instead of null.</li></ol>
 
 App.Js Code:
-```
+```javascript
 import React from 'react';
 import List from './component/List';
 // import List from './List';
