@@ -13,3 +13,34 @@ Ans.<ol><li>Moved the definition of the SingleListItem component inside the List
 <li>Changed the isSelected prop to be a boolean and fixed the onClick handler in the SingleListItem component.</li>
 <li>Updated the propTypes definition of the List component to correctly use the arrayOf propType and make the items prop required.</li>
 <li>Changed the defaultProps definition of the List component to use an empty array instead of null.</li></ol>
+
+```
+import React from 'react';
+import List from './component/List';
+// import List from './List';
+
+const App = () => {
+  const items = [
+    { text: 'Item 1' },
+    { text: 'Item 2' },
+    { text: 'Item 3' },
+  ];
+
+  return (
+    <div>
+      <h1>My List</h1>
+      <List items={items} />
+      <List/>
+
+    </div>
+  );
+};
+
+
+// Single List Item
+
+
+
+
+export default App;
+```
